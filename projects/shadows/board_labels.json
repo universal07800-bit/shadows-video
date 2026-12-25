@@ -1,0 +1,792 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.33,
+  "line": "In this world,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 19 %"
+ },
+ {
+  "n": 2,
+  "id": "02_seven",
+  "t": 1.33,
+  "dur": 2.97,
+  "line": "a shadow picks you on your seventh birthday.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 3,
+  "id": "03_alive",
+  "t": 4.3,
+  "dur": 2.73,
+  "line": "You see, shadows are alive.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_bag",
+  "t": 7.03,
+  "dur": 1.4,
+  "line": "Some carry your bag.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 5,
+  "id": "05_dance",
+  "t": 8.43,
+  "dur": 1.9,
+  "line": "Some dance when you're sad.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 6,
+  "id": "06_dogs",
+  "t": 10.33,
+  "dur": 2.3,
+  "line": "Some chase dogs down the street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 7,
+  "id": "07_rule",
+  "t": 12.63,
+  "dur": 2,
+  "line": "And there's only one rule.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 36 %"
+ },
+ {
+  "n": 8,
+  "id": "08_dark",
+  "t": 14.63,
+  "dur": 2.43,
+  "line": "Never leave your shadow in the dark.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 9,
+  "id": "09_weird",
+  "t": 17.07,
+  "dur": 1.77,
+  "line": "But here's the weird part.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_noon",
+  "t": 18.83,
+  "dur": 6.27,
+  "line": "At noon, every shadow in town leans toward the clock tower, and nobody knows why.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 11,
+  "id": "11_lump",
+  "t": 25.1,
+  "dur": 1.97,
+  "line": "My shadow is called Lump.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 12,
+  "id": "12_flat",
+  "t": 27.07,
+  "dur": 1.03,
+  "line": "He lies flat,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 13,
+  "id": "13_bench",
+  "t": 28.1,
+  "dur": 1.63,
+  "line": "he sleeps under benches,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 14,
+  "id": "14_run",
+  "t": 29.73,
+  "dur": 2.27,
+  "line": "and when I run, he arrives late.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 15,
+  "id": "15_heels",
+  "t": 32,
+  "dur": 3.07,
+  "line": "But he has never once let go of my heels.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 16,
+  "id": "16_lantern",
+  "t": 35.07,
+  "dur": 1.5,
+  "line": "I carry my Grandpa's lantern",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 17,
+  "id": "17_daylight",
+  "t": 36.57,
+  "dur": 2.07,
+  "line": "everywhere, even in daylight,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 18,
+  "id": "18_gsays",
+  "t": 38.63,
+  "dur": 2.87,
+  "line": "because Grandpa always says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 19,
+  "id": "19_alittle",
+  "t": 41.5,
+  "dur": 2.73,
+  "line": "A little light means you're never alone.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ },
+ {
+  "n": 20,
+  "id": "20_brock",
+  "t": 44.23,
+  "dur": 2.5,
+  "line": "Brock got the biggest shadow in town.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 21,
+  "id": "21_carts",
+  "t": 46.73,
+  "dur": 1,
+  "line": "It lifts carts",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 12 %"
+ },
+ {
+  "n": 22,
+  "id": "22_goats",
+  "t": 47.73,
+  "dur": 1.63,
+  "line": "and scares goats.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 23,
+  "id": "23_puddle",
+  "t": 49.37,
+  "dur": 4.03,
+  "line": "Brock calls me Puddle, because my shadow is flat and wet-looking,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 24,
+  "id": "24_everyone",
+  "t": 53.4,
+  "dur": 2.2,
+  "line": "and now everyone calls me Puddle.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, whip-in, push-in 20 %"
+ },
+ {
+  "n": 25,
+  "id": "25_eclipse",
+  "t": 55.6,
+  "dur": 2,
+  "line": "Then came the eclipse.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "very wide, push-in 4 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "26_moon",
+  "t": 57.6,
+  "dur": 1.8,
+  "line": "The moon sat down on the sun,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "very wide, shake"
+ },
+ {
+  "n": 27,
+  "id": "27_black",
+  "t": 59.4,
+  "dur": 2.17,
+  "line": "and noon went black.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 28,
+  "id": "28_rise",
+  "t": 61.57,
+  "dur": 1.7,
+  "line": "Every shadow stood up,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 29,
+  "id": "29_tall",
+  "t": 63.27,
+  "dur": 0.8,
+  "line": "the tall ones,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_small",
+  "t": 64.07,
+  "dur": 0.93,
+  "line": "the small ones,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 8 %"
+ },
+ {
+  "n": 31,
+  "id": "31_dancing",
+  "t": 65,
+  "dur": 1.53,
+  "line": "the dancing ones.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 18 %"
+ },
+ {
+  "n": 32,
+  "id": "32_walk",
+  "t": 66.53,
+  "dur": 2.53,
+  "line": "They turned toward the clock tower and walked,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 18 %"
+ },
+ {
+  "n": 33,
+  "id": "33_dragged",
+  "t": 69.07,
+  "dur": 2.47,
+  "line": "and they dragged us along by our feet.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, pan/whip, shake"
+ },
+ {
+  "n": 34,
+  "id": "34_lamppost",
+  "t": 71.53,
+  "dur": 1.77,
+  "line": "Brock grabbed a lamppost.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 35,
+  "id": "35_pulled",
+  "t": 73.3,
+  "dur": 1.17,
+  "line": "His shadow pulled.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, shake"
+ },
+ {
+  "n": 36,
+  "id": "36_bent",
+  "t": 74.47,
+  "dur": 2.67,
+  "line": "The lamppost bent. Crack!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 37,
+  "id": "37_slide",
+  "t": 77.13,
+  "dur": 2.8,
+  "line": "He let go and slid away down the street.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 38,
+  "id": "38_mayor",
+  "t": 79.93,
+  "dur": 2,
+  "line": "The mayor shouted, \"Stop!\"",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 39,
+  "id": "39_hear",
+  "t": 81.93,
+  "dur": 1.9,
+  "line": "But shadows can't hear.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 40,
+  "id": "40_nell",
+  "t": 83.83,
+  "dur": 2.2,
+  "line": "Nell lit every candle she owned,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 41,
+  "id": "41_longer",
+  "t": 86.03,
+  "dur": 3.43,
+  "line": "and the shadows only grew longer and walked faster.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 42,
+  "id": "42_nobody",
+  "t": 89.47,
+  "dur": 1.63,
+  "line": "Nobody could stop them.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 43,
+  "id": "43_strong",
+  "t": 91.1,
+  "dur": 1.1,
+  "line": "Not the strong ones.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 44,
+  "id": "44_loud",
+  "t": 92.2,
+  "dur": 1.3,
+  "line": "Not the loud ones.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 11 %"
+ },
+ {
+  "n": 45,
+  "id": "45_dog",
+  "t": 93.5,
+  "dur": 1.97,
+  "line": "Not even the mayor's dog.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 46,
+  "id": "46_except",
+  "t": 95.47,
+  "dur": 1.5,
+  "line": "Except me.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 47,
+  "id": "47_lumpflat",
+  "t": 96.97,
+  "dur": 3.27,
+  "line": "Lump lay flat on the cobbles and would not budge,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up"
+ },
+ {
+  "n": 48,
+  "id": "48_glad",
+  "t": 100.23,
+  "dur": 2.7,
+  "line": "and for once I was glad he was lazy.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 49,
+  "id": "49_lookup",
+  "t": 102.93,
+  "dur": 1.03,
+  "line": "I looked up.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 24 %, rising"
+ },
+ {
+  "n": 50,
+  "id": "50_dark2",
+  "t": 103.97,
+  "dur": 3.57,
+  "line": "The tower stood dark, its great lantern cold,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 17 %, rising"
+ },
+ {
+  "n": 51,
+  "id": "51_reach",
+  "t": 107.53,
+  "dur": 3.17,
+  "line": "and every shadow in town was reaching for it.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 21 %"
+ },
+ {
+  "n": 52,
+  "id": "52_understood",
+  "t": 110.7,
+  "dur": 1.77,
+  "line": "That's when I understood.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 53,
+  "id": "53_dontrun",
+  "t": 112.47,
+  "dur": 2.1,
+  "line": "Shadows don't run from the dark,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, pan/whip"
+ },
+ {
+  "n": 54,
+  "id": "54_light",
+  "t": 114.57,
+  "dur": 1.7,
+  "line": "they run to the light.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 55,
+  "id": "55_holding",
+  "t": 116.27,
+  "dur": 3.6,
+  "line": "Seven years ago, Lump picked me because I was holding one.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 56,
+  "id": "56_never",
+  "t": 119.87,
+  "dur": 2.77,
+  "line": "A little light means you're never alone.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 57,
+  "id": "57_door",
+  "t": 122.63,
+  "dur": 1.73,
+  "line": "The tower door was locked.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 58,
+  "id": "58_punch",
+  "t": 124.37,
+  "dur": 1.77,
+  "line": "Brock's shadow punched it.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 11 %, shake"
+ },
+ {
+  "n": 59,
+  "id": "59_nothing",
+  "t": 126.13,
+  "dur": 1,
+  "line": "Nothing.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 60,
+  "id": "60_ladder",
+  "t": 127.13,
+  "dur": 4.8,
+  "line": "Then Lump slid off the ground and up the wall, flat as a ladder.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 20 %, rising"
+ },
+ {
+  "n": 61,
+  "id": "61_up1",
+  "t": 131.93,
+  "dur": 0.2,
+  "line": "Up,",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 62,
+  "id": "62_up",
+  "t": 132.13,
+  "dur": 1.1,
+  "line": "up, up.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, rising"
+ },
+ {
+  "n": 63,
+  "id": "63_slip",
+  "t": 133.23,
+  "dur": 4.43,
+  "line": "I climbed him one step at a time, and halfway, I slipped.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %, rising, shake"
+ },
+ {
+  "n": 64,
+  "id": "64_caught",
+  "t": 137.67,
+  "dur": 1.53,
+  "line": "Lump caught my heels.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 21 %, rising, shake"
+ },
+ {
+  "n": 65,
+  "id": "65_top",
+  "t": 139.2,
+  "dur": 2.27,
+  "line": "At the top, I lifted Grandpa's lantern",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 66,
+  "id": "66_wick",
+  "t": 141.47,
+  "dur": 2.03,
+  "line": "and touched the flame to the wick.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 67,
+  "id": "67_whoosh",
+  "t": 143.5,
+  "dur": 0.9,
+  "line": "Whoosh!",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %, rising, shake"
+ },
+ {
+  "n": 68,
+  "id": "68_blazed",
+  "t": 144.4,
+  "dur": 1.9,
+  "line": "The great lantern blazed and",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 69,
+  "id": "69_stopped",
+  "t": 146.3,
+  "dur": 1.93,
+  "line": "every shadow stopped.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 70,
+  "id": "70_below",
+  "t": 148.23,
+  "dur": 3.8,
+  "line": "Everyone gathered below, staring up at me with their mouths open.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 71,
+  "id": "71_moonmoved",
+  "t": 152.03,
+  "dur": 1.37,
+  "line": "Then the moon moved,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 72,
+  "id": "72_sunback",
+  "t": 153.4,
+  "dur": 1.17,
+  "line": "the sun came back,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 25 %"
+ },
+ {
+  "n": 73,
+  "id": "73_home",
+  "t": 154.57,
+  "dur": 2.33,
+  "line": "and every shadow walked home,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 74,
+  "id": "74_cat",
+  "t": 156.9,
+  "dur": 1.7,
+  "line": "quiet as a cat.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 75,
+  "id": "75_brocklook",
+  "t": 158.6,
+  "dur": 2.57,
+  "line": "Brock looked at me for a long time.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 76,
+  "id": "76_thanks",
+  "t": 161.17,
+  "dur": 2.1,
+  "line": "\"Thanks, Puddle,\" he said.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 77,
+  "id": "77_lanterns",
+  "t": 163.27,
+  "dur": 2.8,
+  "line": "Now every kid in town carries a lantern.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, whip-in, push-in 15 %"
+ },
+ {
+  "n": 78,
+  "id": "78_lamp",
+  "t": 166.07,
+  "dur": 2.87,
+  "line": "Nobody calls me Puddle, they call me Lamp.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 79,
+  "id": "79_lumpstill",
+  "t": 168.93,
+  "dur": 3.1,
+  "line": "And Lump still won't stand up.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium"
+ }
+]
